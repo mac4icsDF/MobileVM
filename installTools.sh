@@ -207,6 +207,7 @@ cd iTunesBeautify
 .  bin/activate
 wget -P ./bin/ https://raw.githubusercontent.com/mac4icsDF/iTunesBeautify/refs/heads/main/iTunesBeautify.py
 mv ./bin/iTunesBeautify.py ./bin/iTunesBeautify
+chmod +x ./bin/iTunesBeautify
 python -m pip install --upgrade pip
 pip install cryptography
 deactivate
