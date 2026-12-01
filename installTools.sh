@@ -154,10 +154,10 @@ sudo systemctl enable --now usbmuxd
 cd /home/user/py-venvs
 python3 -m venv pymobiledevice3
 cd pymobiledevice3
-.  pymobiledevice3/bin/activate
+.  bin/activate
 pip install pymobiledevice3
 deactivate
-sudo ln -s /home/user/py-venvs/pymobiledevice3/bin/pymobiledevice3 /usr/local/bin/mvt-ios
+sudo ln -s /home/user/py-venvs/pymobiledevice3/bin/pymobiledevice3 /usr/local/bin/pymobiledevice3
 
 #plaso log2timeline
 printf "Installing log2timeline...\n"
@@ -188,7 +188,7 @@ cargo build --release
 sudo cp ../target/release/unifiedlog_iterator /usr/local/bin/
 
 #Adb
-printf "ADB Tools"
+printf "Installing ADB Tools..."
 sudo apt install adb fastboot android-sdk-platform-tools-common -y
 
 
