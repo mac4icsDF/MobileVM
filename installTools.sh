@@ -196,8 +196,21 @@ cargo build --release
 sudo cp ../target/release/unifiedlog_iterator /usr/local/bin/
 
 #Adb
-printf "Installing ADB Tools..."
+printf "Installing ADB Tools...\n"
 sudo apt install adb fastboot android-sdk-platform-tools-common -y
+
+#iTunesBeautify
+printf "Installing iTunesBeautify...\n"
+cd /home/user/py-venvs
+python3 -m venv iTunesBeautify
+cd iTunesBeautify
+.  bin/activate
+wget -P ./bin/ https://raw.githubusercontent.com/mac4icsDF/iTunesBeautify/refs/heads/main/iTunesBeautify.py
+mv ./bin/iTunesBeautify.py ./bin/iTunesBeautify
+python -m pip install --upgrade pip
+pip install cryptography
+deactivate
+sudo ln -s /home/user/py-venvs/iTunesBeautify/bin/iTunesBeautify /usr/local/bin/iTunesBeautify
 
 
 #TODO:
