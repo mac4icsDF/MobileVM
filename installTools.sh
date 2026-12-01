@@ -33,6 +33,10 @@ sudo apt install -y curl
 printf "Installing OpenCode...\n"
 curl -fsSL https://opencode.ai/install | bash
 
+#oh my pi
+printf "Installing Oh my pi...\n"
+curl -fsSL https://omp.sh/install | sh
+
 #vscodium
 printf "Installing VSCodium...\n"
 mkdir /home/user/tmp
@@ -65,6 +69,8 @@ pip install mvt
 mvt-ios download-iocs
 mvt-android download-iocs
 deactivate
+sudo ln -s /home/user/py-venvs/mvt/bin/mvt-android /usr/local/bin/mvt-android
+sudo ln -s /home/user/py-venvs/mvt/mvt-ios /usr/local/bin/mvt-ios
 
 #aleapp
 printf "Installing ALEAPP...\n"
@@ -170,10 +176,11 @@ cd macos-UnifiedLogs/examples/unifiedlog_iterator/
 cargo build --release
 sudo cp ../target/release/unifiedlog_iterator /usr/local/bin/
 
-
+#Adb
+printf "ADB Tools"
+sudo apt install adb fastboot android-sdk-platform-tools-common -y
 
 
 #TODO:
 #- [ ] Jadx
 #- [ ] Android studio
-#- [ ] Adb
