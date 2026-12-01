@@ -39,7 +39,7 @@ sudo apt install -y curl
 
 #opencode
 printf "Installing OpenCode...\n"
-curl -fsSL https://opencode.ai/install | bash
+curl -fsSL https://opencode.ai/v2/install | bash
 
 #oh my pi
 printf "Installing Oh my pi...\n"
