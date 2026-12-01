@@ -13,6 +13,14 @@ sudo apt install -y open-vm-tools open-vm-tools-desktop
 printf "Installing git...\n"
 sudo apt install -y git
 
+#NFS
+printf "Installing NFS-Client...\n"
+sudo apt install nfs-common
+
+#SMB
+printf "Installing SMB-Client...\n"
+sudo apt install cifs-utils
+
 #htop
 printf "Installing htop...\n"
 sudo apt install -y htop
