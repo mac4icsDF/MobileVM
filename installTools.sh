@@ -15,11 +15,11 @@ sudo apt install -y git
 
 #NFS
 printf "Installing NFS-Client...\n"
-sudo apt install nfs-common
+sudo apt install -y nfs-common
 
 #SMB
 printf "Installing SMB-Client...\n"
-sudo apt install cifs-utils
+sudo apt install -y cifs-utils
 
 #htop
 printf "Installing htop...\n"
