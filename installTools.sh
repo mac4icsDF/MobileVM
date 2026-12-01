@@ -70,7 +70,7 @@ mvt-ios download-iocs
 mvt-android download-iocs
 deactivate
 sudo ln -s /home/user/py-venvs/mvt/bin/mvt-android /usr/local/bin/mvt-android
-sudo ln -s /home/user/py-venvs/mvt/mvt-ios /usr/local/bin/mvt-ios
+sudo ln -s /home/user/py-venvs/mvt/bin/mvt-ios /usr/local/bin/mvt-ios
 
 #aleapp
 printf "Installing ALEAPP...\n"
@@ -147,6 +147,17 @@ make -j$(nproc)
 sudo make install
 sudo ldconfig
 
+#pymobiledevice3
+printf "Installing pymobiledevice3...\n"
+sudo apt install -y curl usbmuxd libusbmuxd-tools
+sudo systemctl enable --now usbmuxd
+cd /home/user/py-venvs
+python3 -m venv pymobiledevice3
+cd pymobiledevice3
+.  pymobiledevice3/bin/activate
+pip install pymobiledevice3
+deactivate
+sudo ln -s /home/user/py-venvs/pymobiledevice3/bin/pymobiledevice3 /usr/local/bin/mvt-ios
 
 #plaso log2timeline
 printf "Installing log2timeline...\n"
